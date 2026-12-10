@@ -1,0 +1,1 @@
+"""JobMarket Intelligence package."""
