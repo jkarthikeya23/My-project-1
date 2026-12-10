@@ -1,0 +1,16 @@
+job_title,company,location,skills,min_salary_lpa,max_salary_lpa,experience_years,employment_type,posted_date
+Data Analyst,Northstar Analytics,Bengaluru,"SQL, Python, Excel, Power BI, Statistics",4.5,7.0,0,Full-time,2026-10-03
+Data Analyst,BluePeak Labs,Hyderabad,"SQL, Excel, Python, Tableau",4.0,6.5,1,Full-time,2026-10-05
+Junior Data Analyst,InsightWorks,Chennai,"Excel, SQL, Power BI, Communication",3.2,5.0,0,Full-time,2026-10-07
+Business Analyst,Orbit Systems,Hyderabad,"SQL, Excel, Power BI, Requirements",4.0,7.5,1,Full-time,2026-10-09
+Data Engineer,CloudBridge,Bengaluru,"Python, SQL, ETL, Airflow, Spark, AWS",6.0,10.0,1,Full-time,2026-10-11
+Junior Data Engineer,DataForge,Pune,"Python, SQL, PostgreSQL, Docker",4.5,7.0,0,Full-time,2026-10-12
+Python Developer,CodeHarbor,Chennai,"Python, Flask, REST API, Git, SQL",3.5,6.0,0,Full-time,2026-10-13
+ML Engineer,VectorMind,Bengaluru,"Python, Machine Learning, Pandas, scikit-learn, SQL",6.0,11.0,2,Full-time,2026-10-14
+Data Analyst,MetricTree,Mumbai,"SQL, Python, Tableau, Statistics",4.0,7.0,1,Full-time,2026-10-15
+BI Developer,VisualStack,Hyderabad,"Power BI, DAX, SQL, Excel, Data Modeling",4.5,8.0,1,Full-time,2026-10-16
+Data Engineer,PipelinePro,Chennai,"Python, SQL, Airflow, AWS, Spark",6.5,10.5,2,Full-time,2026-10-18
+QA Analyst,QualityFirst,Pune,"Python, SQL, Selenium, API Testing",3.5,6.0,0,Full-time,2026-10-19
+Cloud Engineer,CloudNine,Bengaluru,"AWS, Docker, Linux, Python, Kubernetes",5.5,9.0,1,Full-time,2026-10-20
+Data Analyst,OpenMetrics,Remote,"SQL, Excel, Python, Power BI, Statistics",4.0,7.5,0,Full-time,2026-10-21
+Backend Developer,StackRoute,Hyderabad,"Python, Django, PostgreSQL, Docker, REST API",4.0,7.0,1,Full-time,2026-10-22
